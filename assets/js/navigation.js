@@ -43,6 +43,6 @@ if (
     { threshold: 0.12 },
   );
   document
-    .querySelectorAll(".hardware-panel, .manifesto h2, .story-heading, .value")
+    .querySelectorAll(".value")
     .forEach((element) => observer.observe(element));
 }

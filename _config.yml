@@ -21,10 +21,13 @@
 title: Wynk Health
 email: info@wynkhealth.com
 description: >-
-  Making Healthcare Human Again. Wynk is built to ease the work around the visit,
-  so care teams have more time for the people in front of them.
+  Making Healthcare Human Again. Wynk connects conversational intake, vitals,
+  and provider review for outpatient practices on athenahealth.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://wynkhealth.com" # the base hostname & protocol for your site, e.g. http://example.com
+# Set to the public Wynk.health signup URL once that flow is live.
+# A null value routes marketing calls to action to the existing contact form.
+athena_signup_url: null
 twitter_username: wynkhealth
 github_username: wynkhealth
 
@@ -36,6 +39,7 @@ plugins:
 
 # Exclude from processing
 exclude:
+  - DESIGN.md
   - CLAUDE.md
   - README.md
   - assets/videos/
