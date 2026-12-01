@@ -3,12 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" href="{{ '/assets/fonts/cabin-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/marketing.css' | relative_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/logo/wynk.svg' | relative_url }}">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
   {% seo %}
 </head>
 <body>
@@ -19,10 +18,10 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">+</span></button>
       <div id="site-nav" class="site-nav">
         <a href="{{ '/#wynk-kit' | relative_url }}">Wynk Kit</a>
-        <a href="{{ '/#features' | relative_url }}">The experience</a>
-        <a href="{{ '/#integrations' | relative_url }}">Integrations</a>
+        <a href="{{ '/#features' | relative_url }}">How it works</a>
+        <a href="{{ '/#integrations' | relative_url }}">athenahealth</a>
         <a href="{{ '/culture/' | relative_url }}" {% if page.url == '/culture/' %}aria-current="page"{% endif %}>Our culture</a>
-        <a class="button button-small" href="{{ '/contact' | relative_url }}">Let’s talk <span aria-hidden="true">↗</span></a>
+        {% include athena-cta.html class="button-small" %}
       </div>
     </nav>
   </header>
@@ -31,8 +30,8 @@
     <div class="wrap footer-top">
       <div><a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo/wynk.svg' | relative_url }}" alt="Wynk Health" width="115" height="42" loading="lazy"></a><p>Less screen time.<br>More human time.</p></div>
       <nav aria-label="Footer navigation"><a href="{{ '/#wynk-kit' | relative_url }}">Wynk Kit</a>
-        <a href="{{ '/#features' | relative_url }}">The experience</a><a href="{{ '/#integrations' | relative_url }}">Integrations</a><a href="{{ '/culture/' | relative_url }}">Our culture</a><a href="{{ '/contact' | relative_url }}">Contact us</a></nav>
-      <div class="footer-note">Technology should work for people.<br>Especially the people who care for us.</div>
+        <a href="{{ '/#features' | relative_url }}">How it works</a><a href="{{ '/#integrations' | relative_url }}">athenahealth</a><a href="{{ '/culture/' | relative_url }}">Our culture</a><a href="{{ '/contact' | relative_url }}">Contact us</a></nav>
+      <div class="footer-note"><a href="https://wynk.health/users/sign_in">Wynk sign in</a></div>
     </div>
     <div class="wrap footer-bottom"><span>© {{ site.time | date: '%Y' }} Wynk Health</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
   </footer>

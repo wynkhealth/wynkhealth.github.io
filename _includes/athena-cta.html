@@ -1,0 +1,2 @@
+{%- assign contact_url = '/contact' | relative_url -%}
+<a class="button{% if include.class %} {{ include.class }}{% endif %}" href="{{ site.athena_signup_url | default: contact_url | escape }}">Get started with Wynk <span class="button-arrow" aria-hidden="true"></span></a>

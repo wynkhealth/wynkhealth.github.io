@@ -1,28 +1,90 @@
 ---
 layout: default
 ---
-<section class="product-hero">
-  <div class="wrap hero-heading">
-    <p class="eyebrow">Wynk Health</p>
-    <h1>Making Healthcare<br><span>Human Again</span></h1>
-    <p class="hero-tagline">Less screen time. More human time.</p>
-    <div class="actions"><a class="button" href="{{ '/contact' | relative_url }}">Meet Wynk</a><a class="text-link" href="#wynk-kit">Explore the Wynk Kit <span aria-hidden="true">↗</span></a></div>
+<section class="visit-hero" aria-labelledby="home-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="home-title">Making Healthcare<br>Human Again.</h1>
+      <p class="hero-promise">Less screen time. More human time.</p>
+      <p class="hero-summary">Make the minutes before care count. Wynk connects patient intake, vitals, and provider review in one workflow for outpatient practices on athenahealth.</p>
+      <div class="hero-actions">
+        {% include athena-cta.html %}
+        <a class="text-link" href="#features">See how it works</a>
+      </div>
+    </div>
+    <figure class="hero-scene">
+      <img src="{{ '/assets/images/wynk-rooming.webp' | relative_url }}"
+           srcset="{{ '/assets/images/wynk-rooming-small.webp' | relative_url }} 720w, {{ '/assets/images/wynk-rooming.webp' | relative_url }} 1347w"
+           sizes="(max-width: 860px) 100vw, (max-width: 1296px) 56vw, calc(100vw - 652px)"
+           alt="A medical assistant takes a patient's blood pressure with the Wynk Kit beside them"
+           width="1347" height="1168" fetchpriority="high">
+      <figcaption>Illustrated visit with the Wynk Kit</figcaption>
+    </figure>
   </div>
-  <div class="kit-stage" aria-label="The Wynk Kit hardware: a tablet, blood pressure monitor, and scale">
-    <img class="stage-bpm" src="{{ '/assets/images/withings-bpm.webp' | relative_url }}" alt="Blood pressure monitor" width="1600" height="1353" fetchpriority="high">
-    <div class="stage-tablet"><div class="tablet-message"><img src="{{ '/assets/logo/wynk.svg' | relative_url }}" alt="Wynk" width="115" height="42"><p>More human.<br>By design.</p><span>THE WYNK KIT</span></div><img src="{{ '/assets/images/ipad-mockup.webp' | relative_url }}" alt="Tablet with an illustrative Wynk brand screen" width="1226" height="1600" fetchpriority="high"></div>
-    <img class="stage-scale" src="{{ '/assets/images/withings-scale.webp' | relative_url }}" alt="Scale with measurement bar" width="1600" height="877" fetchpriority="high">
-  </div>
-  <p class="stage-caption">Thoughtful hardware. Helpful intelligence. More room for care.</p>
 </section>
-<section class="section manifesto" id="features"><div class="wrap"><p class="eyebrow">A better way to be present</p><h2>Your patients deserve<br>your attention.<br><span>Let’s make room for it.</span></h2><p class="manifesto-copy">The questions. The vitals. The information that needs to get to the chart. Wynk brings a more thoughtful approach to the work around the visit, so care teams can focus on the person at the center of it.</p></div></section>
-<section id="wynk-kit" class="section kit-intro"><div class="wrap"><p class="eyebrow">Introducing the Wynk Kit</p><h2>Care you can feel.<br><span>Intelligence you don’t have to.</span></h2><p class="kit-lede">Hardware and intelligence.<br>Designed around the same thing: people.</p><a class="text-link" href="{{ '/contact' | relative_url }}">Find the right kit for your practice <span aria-hidden="true">↗</span></a>
-<div class="hardware-showcase">
-  <article class="hardware-panel pressure-panel"><div class="hardware-copy"><p class="eyebrow">Blood pressure</p><h3>A familiar step.<br>A more thoughtful workflow.</h3></div><img src="{{ '/assets/images/withings-bpm.webp' | relative_url }}" alt="Blood pressure monitor shown with its cuff open" width="1600" height="1353" loading="lazy"><p class="hardware-description">Keep vital measurements part of the visit, with hardware considered alongside the people and workflows around it.</p></article>
-  <article class="hardware-panel scale-panel"><div class="hardware-copy"><p class="eyebrow">Measurements</p><h3>Small details.<br>A fuller picture.</h3></div><img src="{{ '/assets/images/withings-scale.webp' | relative_url }}" alt="Scale with measurement bar, shown from above at an angle" width="1600" height="877" loading="lazy"><p class="hardware-description">Make room for the measurements that matter, as part of a kit planned around your practice.</p></article>
-</div><p class="product-note">Kit configuration, supported workflows, and device availability are confirmed with your practice. Tablet screen shown is a brand illustration.</p></div></section>
-<section class="section visit-story"><div class="wrap"><div class="story-heading"><p class="eyebrow">A little less friction. At every step.</p><h2>Built around the visit.<br><span>And everyone in it.</span></h2></div><div class="visit-steps"><article><span class="number">01</span><h3>Start with listening.</h3><p>Make intake a conversation. Give patients room to share what matters and medical assistants a clearer starting point.</p></article><article><span class="number">02</span><h3>Make room for care.</h3><p>Bring the kit into the rooming workflow. Keep the focus on the patient, with tools designed to support the team.</p></article><article><span class="number">03</span><h3>Keep people in control.</h3><p>Bring the information gathered into the clinical workflow, keeping care-team review and judgment at the center.</p></article></div></div></section>
-<section class="human-moment"><div class="human-moment-image"><img src="{{ '/assets/parallax/hero-1.jpg' | relative_url }}" alt="A healthcare professional reviewing information on a tablet" width="1600" height="720" loading="lazy"></div><div class="wrap human-moment-copy"><p class="eyebrow">The point of all this technology?</p><h2>A little more<br>human time.</h2><p>Less getting in the way.<br>More being there.</p></div></section>
-<section id="integrations" class="section integrations"><div class="wrap"><p class="eyebrow">Your workflow. Your EHR.</p><h2>Better together.</h2><p class="integration-intro">Care doesn’t happen in another silo. Let’s talk about the integration options available for the systems your team already uses.</p><div class="integration-cards"><figure><img src="{{ '/assets/logos/epic.png' | relative_url }}" alt="Epic" width="288" height="78" loading="lazy"></figure><figure><img src="{{ '/assets/logos/athenahealth.svg' | relative_url }}" alt="athenahealth" width="205" height="29" loading="lazy"></figure></div><p class="integration-note">Availability and scope vary by EHR and practice. Logos identify the systems only; they do not imply certification or endorsement.</p><a class="text-link" href="{{ '/contact' | relative_url }}">Talk about your workflow <span aria-hidden="true">↗</span></a></div></section>
-<section class="section commitment"><div class="wrap"><p class="eyebrow">Our promise to care teams</p><h2>Success Without<br><span>Compromise</span></h2><p>Better workflows. Meaningful patient relationships.<br>There should be room for both.</p><a class="text-link" href="{{ '/culture/' | relative_url }}">The thinking behind Wynk <span aria-hidden="true">↗</span></a></div></section>
-<section class="section closing"><div class="wrap"><p class="eyebrow">Let’s make room for care</p><h2>Ready for a<br>more human day?</h2><p>Tell us about your practice. We’ll start by listening.</p><a class="button" href="{{ '/contact' | relative_url }}">Start a conversation</a></div></section>
+
+<section id="features" class="section visit-workflow" aria-labelledby="workflow-title">
+  <div class="wrap">
+    <div class="section-intro">
+      <h2 id="workflow-title">One connected visit.<br>From the first question to the chart.</h2>
+      <p>Use the time in the waiting room and exam room to get the visit ready. By the time the provider walks in, the patient’s priorities and the team’s intake are already together.</p>
+    </div>
+    <div class="workflow-grid">
+      <ol class="workflow-steps" role="list">
+        <li><h3>Patients share what matters.</h3><p>Wynk guides a conversation and reflects back what it heard. Patients confirm what they want to discuss.</p></li>
+        <li><h3>MAs confirm the intake.</h3><p>Medical assistants guide or review intake, capture vitals, and make sure the details are ready for the provider.</p></li>
+        <li><h3>Providers review and approve.</h3><p>Providers start with the visit agenda and intake in hand. Approved information goes to athenahealth.</p></li>
+      </ol>
+      <figure class="workflow-scene">
+        <img src="{{ '/assets/images/wynk-agenda.webp' | relative_url }}" alt="A patient reviews an illustrative visit agenda on the Wynk iPad" width="1000" height="869" loading="lazy">
+        <figcaption>Visit agenda illustration</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="wynk-kit" class="kit-showcase" aria-labelledby="kit-title">
+  <div class="wrap kit-showcase-grid">
+    <div class="kit-copy">
+      <h2 id="kit-title">The Wynk Kit.</h2>
+      <p class="kit-statement">An iPad. Connected devices. One rooming workflow.</p>
+      <p>Take a blood pressure reading with a supported monitor and it appears in Wynk. Your MA can confirm the reading while staying with the patient.</p>
+      <a class="text-link" href="#integrations">See how it connects to athenahealth</a>
+    </div>
+    <figure class="kit-display">
+      <div class="kit-devices">
+        <div class="kit-ipad"><img src="{{ '/assets/images/ipad-mockup.webp' | relative_url }}" alt="iPad with a stylized Wynk screen" width="1226" height="1600" loading="lazy"></div>
+        <img class="kit-monitor" src="{{ '/assets/images/withings-bpm.webp' | relative_url }}" alt="Connected blood pressure monitor" width="1600" height="1353" loading="lazy">
+        <img class="kit-scale" src="{{ '/assets/images/withings-scale.webp' | relative_url }}" alt="Connected scale" width="1600" height="877" loading="lazy">
+      </div>
+      <figcaption>Illustrative kit. Device options and workflow support vary by practice.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section athena-story" id="integrations" aria-labelledby="athena-title">
+  <div class="wrap">
+    <div class="athena-grid">
+      <figure class="review-scene">
+        <img src="{{ '/assets/images/wynk-review.webp' | relative_url }}" alt="A patient and clinician review medication information together with Wynk" width="1000" height="867" loading="lazy">
+        <figcaption>Medication review illustration</figcaption>
+      </figure>
+      <div class="athena-copy">
+        <h2 id="athena-title">Built for practices on athenahealth.</h2>
+        <p>Start with appointments from athenahealth. Review the intake in Wynk, then send approved information back to the chart.</p>
+        <p>Wynk is live in an outpatient practice on athenahealth. We’re onboarding more practices, starting with busy primary care and orthopedics teams.</p>
+        {% include athena-cta.html %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="practice-invitation" aria-labelledby="invitation-title">
+  <div class="wrap invitation-grid">
+    <div>
+      <h2 id="invitation-title">Give your team a head start on the visit.</h2>
+      <p>Tell us about your athenahealth practice. We’ll work with you to choose a workflow and a room to start with.</p>
+    </div>
+    {% include athena-cta.html class="button-light" %}
+  </div>
+</section>
