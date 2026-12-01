@@ -1,0 +1,240 @@
+.culture-hero,
+.culture-promise {
+  background: var(--night);
+  color: #fff;
+}
+
+.culture-hero {
+  padding-block: clamp(36px, 6vw, 82px);
+}
+
+.culture-hero-grid,
+.belief-grid,
+.work-grid,
+.culture-promise-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .88fr);
+  gap: clamp(24px, 5vw, 88px);
+}
+
+.culture-hero-grid {
+  align-items: center;
+}
+
+.culture-hero h1,
+.culture-belief h2,
+.culture-work h2,
+.culture-values h2,
+.culture-promise h2 {
+  letter-spacing: -.04em;
+  text-wrap: balance;
+}
+
+.culture-hero h1 {
+  max-width: 11ch;
+  font-size: clamp(48px, 6.2vw, 88px);
+  font-weight: 700;
+}
+
+.culture-hero h1 span {
+  color: var(--cyan);
+}
+
+.culture-hero .large-copy {
+  max-width: 24ch;
+  margin-top: 24px;
+}
+
+.culture-hero-copy > p + p,
+.culture-promise p {
+  max-width: 42ch;
+  color: #cfdfed;
+}
+
+.culture-jump {
+  min-height: 44px;
+  margin-top: 22px;
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--cyan);
+  font-size: 16px;
+  text-underline-offset: .22em;
+}
+
+.culture-jump .button-arrow {
+  transform: rotate(135deg) translateY(2px);
+}
+
+.culture-scene {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.culture-scene::after {
+  content: "";
+  position: absolute;
+  inset: 100% 15% auto 0;
+  height: 3px;
+  background: var(--cyan);
+}
+
+.culture-scene img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.18;
+  object-fit: cover;
+}
+
+.culture-scene figcaption {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 8px;
+  background: var(--paper);
+  color: var(--night);
+  font-size: 13px;
+}
+
+.culture-belief h2,
+.culture-work h2,
+.culture-values h2,
+.culture-promise h2 {
+  font-size: clamp(38px, 5vw, 70px);
+}
+
+.culture-belief h2,
+.culture-work h2,
+.culture-promise h2 {
+  text-wrap: initial;
+}
+
+.belief-copy .large-copy {
+  color: var(--navy);
+}
+
+.belief-copy p + p {
+  color: var(--quiet);
+}
+
+.culture-work {
+  background: #e5f4f6;
+  padding-block: clamp(42px, 6.5vw, 92px);
+}
+
+.culture-work h2 {
+  color: var(--teal);
+}
+
+.value-grid {
+  margin-top: clamp(26px, 4vw, 52px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.culture-value {
+  padding: clamp(22px, 3vw, 42px);
+  background: var(--paper);
+}
+
+.culture-value h3 {
+  font-size: clamp(28px, 3vw, 40px);
+  text-wrap: initial;
+}
+
+.culture-value p {
+  max-width: 42ch;
+  margin-top: 12px;
+  color: var(--quiet);
+}
+
+.culture-value .value-meaning {
+  color: var(--teal);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.value-feature {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  grid-row: span 2;
+  background: var(--cyan);
+  color: var(--night);
+}
+
+.value-feature h3 {
+  font-size: clamp(39px, 5.2vw, 74px);
+  letter-spacing: -.04em;
+}
+
+.value-feature p {
+  color: var(--night);
+  font-size: clamp(18px, 2vw, 24px);
+}
+
+.value-feature .value-meaning {
+  margin-top: 22px;
+  color: var(--night);
+}
+
+.culture-promise {
+  padding-block: clamp(44px, 6.5vw, 94px);
+}
+
+.culture-promise-grid {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.culture-promise p {
+  margin-top: 16px;
+}
+
+@media (max-width: 760px) {
+  .culture-hero-grid,
+  .belief-grid,
+  .work-grid,
+  .culture-promise-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .culture-hero h1 {
+    font-size: clamp(42px, 11vw, 64px);
+  }
+
+  .culture-hero .large-copy {
+    margin-top: 16px;
+  }
+
+  .culture-hero-copy > p + p {
+    margin-top: 12px;
+  }
+
+  .culture-jump {
+    margin-top: 10px;
+  }
+
+  .culture-scene {
+    width: min(100%, 580px);
+  }
+
+  .culture-scene img {
+    aspect-ratio: 1.35;
+  }
+
+  .culture-promise .button {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 600px) {
+  .value-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .value-feature {
+    grid-row: auto;
+  }
+}

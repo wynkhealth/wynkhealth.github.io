@@ -259,135 +259,6 @@ textarea:focus-visible {
 .footer-bottom a {
   text-decoration: none;
 }
-/* Culture follows the same editorial scale and restrained rhythm. */
-.culture-hero {
-  background: var(--dark);
-  color: #fff;
-  padding: 96px 0 0;
-  text-align: left;
-}
-.culture-hero-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  align-items: end;
-  gap: clamp(30px, 6vw, 90px);
-}
-.culture-hero h1 {
-  font-size: clamp(48px, 6.2vw, 88px);
-  letter-spacing: -.04em;
-  text-wrap: initial;
-}
-.culture-hero h1 span {
-  color: var(--cyan);
-}
-.culture-hero-grid > div {
-  max-width: 660px;
-}
-.culture-hero-grid > div > p:last-child {
-  margin-top: 24px;
-  color: #b6c6d5;
-  font-size: 20px;
-  line-height: 1.6;
-}
-.culture-hero-foot {
-  display: flex;
-  justify-content: space-between;
-  gap: 24px;
-  border-top: 1px solid #ffffff24;
-  margin-top: 74px;
-  padding: 24px 0;
-  font-size: 13px;
-  color: #c1cdd8;
-}
-.culture-hero-foot > a {
-  text-decoration: none;
-}
-.belief-grid,
-.work-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-}
-.belief-grid h2,
-.work-grid h2 {
-  font-size: clamp(40px, 4.5vw, 64px);
-}
-.belief-grid > div:last-child > p:not(.large-copy),
-.work-grid > div:last-child > p:not(.large-copy) {
-  color: var(--muted);
-  font-size: 20px;
-}
-.culture-work {
-  background: var(--light);
-}
-.work-grid .lede {
-  margin-top: 28px;
-}
-.values-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 70px;
-  margin-bottom: 70px;
-}
-.values-heading h2 {
-  font-size: clamp(40px, 4.5vw, 64px);
-}
-.values-heading > p {
-  max-width: 30ch;
-  font-size: 19px;
-  color: var(--muted);
-}
-.value-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 52px 72px;
-}
-.value {
-  padding: 36px 0 0;
-  border-top: 1px solid var(--line);
-}
-.value h3 {
-  font-size: 34px;
-  margin-bottom: 20px;
-}
-.value p {
-  font-size: 19px;
-  color: var(--muted);
-}
-.value .value-meaning {
-  margin-top: 24px;
-  color: var(--navy);
-  font-size: 16px;
-}
-.value-wide {
-  grid-column: 1/-1;
-  display: grid;
-  grid-template-columns: 4fr 3fr;
-  gap: 36px;
-}
-.value-wide .value-meaning {
-  margin-top: 0;
-  padding-left: 32px;
-  border-left: 1px solid var(--line);
-}
-.culture-promise {
-  background: var(--dark);
-  color: #fff;
-  text-align: center;
-}
-.culture-promise h2 {
-  font-size: clamp(46px, 5.8vw, 82px);
-}
-.culture-promise p {
-  max-width: 48ch;
-  margin: 32px auto;
-  color: #c8d5e2;
-  font-size: 22px;
-}
-.culture-promise .button {
-  margin-top: 8px;
-}
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -449,15 +320,8 @@ textarea:focus-visible {
   .site-nav {
     gap: 25px;
   }
-  .belief-grid,
-  .work-grid {
-    gap: 48px;
-  }
   .footer-top {
     gap: 36px;
-  }
-  .values-heading {
-    gap: 32px;
   }
 }
 @media (max-width: 900px) {
@@ -518,34 +382,6 @@ textarea:focus-visible {
   .footer-note {
     grid-column: 1/-1;
   }
-  .values-heading {
-    align-items: start;
-    flex-direction: column;
-    gap: 24px;
-    margin-bottom: 40px;
-  }
-  .values-heading > p {
-    max-width: 55ch;
-  }
-  .value-grid {
-    gap: 40px;
-  }
-  .value-wide {
-    grid-template-columns: 1fr;
-  }
-  .value-wide .value-meaning {
-    border-left: 0;
-    padding: 0;
-  }
-  .culture-hero {
-    padding-top: 70px;
-  }
-  .culture-hero-grid {
-    grid-template-columns: 1fr;
-  }
-  .culture-hero-foot {
-    margin-top: 56px;
-  }
   .contact-grid {
     gap: 36px;
   }
@@ -594,70 +430,11 @@ textarea:focus-visible {
     flex-direction: column;
     gap: 8px;
   }
-  .culture-hero {
-    padding-top: 52px;
-  }
-  .culture-hero h1 {
-    font-size: clamp(42px, 10.7vw, 60px);
-  }
-  .culture-hero-grid {
-    gap: 28px;
-  }
-  .culture-hero-grid .large-copy {
-    font-size: 24px;
-  }
-  .culture-hero-grid > div > p:last-child {
-    font-size: 18px;
-  }
-  .culture-hero-foot {
-    align-items: start;
-    flex-direction: column;
-    gap: 8px;
-    margin-top: 40px;
-    padding: 20px 0;
-    text-align: left;
-    font-size: 12px;
-  }
-  .belief-grid,
-  .work-grid,
-  .value-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-  .belief-grid h2,
-  .work-grid h2,
-  .values-heading h2 {
-    font-size: 40px;
-  }
-  .belief-grid > div:last-child > p:not(.large-copy),
-  .work-grid > div:last-child > p:not(.large-copy) {
-    font-size: 18px;
-  }
   .large-copy {
     font-size: 26px;
   }
   .lede {
     font-size: 20px;
-  }
-  .value-wide {
-    grid-column: auto;
-  }
-  .value h3 {
-    font-size: 30px;
-  }
-  .value p {
-    font-size: 18px;
-  }
-  .culture-promise h2 {
-    font-size: 48px;
-  }
-  .culture-promise p {
-    font-size: 20px;
-  }
-  .culture-promise .button {
-    font-size: 14px;
-    width: 100%;
-    gap: 12px;
   }
   .contact-grid {
     grid-template-columns: 1fr;
@@ -674,19 +451,6 @@ textarea:focus-visible {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .is-revealed {
-    animation: rise-in 0.75s ease both;
-  }
-  @keyframes rise-in {
-    from {
-      opacity: 0.7;
-      transform: translateY(22px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   html {
